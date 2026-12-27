@@ -23,3 +23,7 @@ To run for a different platform, use the `--platform platform` flag. E.g.
 dx serve --platform desktop
 ```
 
+If your phone uses arm64-v8a or any other architecture, then run the android setup with a specific target
+```bash
+dx serve --platform android --target aarch64-linux-android
+```
